@@ -7,6 +7,9 @@ enableRobotsTXT = true
 [params]
   description = "Plain-English guides to choosing medical textbooks: which book suits which student, and where an older edition is enough."
   author = "Med Student Bookshelf"
+  # true = ask search engines not to index any page (traffic comes from social media).
+  # Set to false to let Google index the site again.
+  noindexSite = true
   # Replace with your Amazon Associates tracking ID once approved.
   amazonTag = "yourtag-20"
   amazonDomain = "www.amazon.com"

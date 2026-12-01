@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
-
+{{ if not site.Params.noindexSite }}
 Sitemap: {{ "sitemap.xml" | absURL }}
+{{ end }}

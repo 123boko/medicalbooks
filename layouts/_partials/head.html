@@ -12,7 +12,7 @@
   {{- $title = printf "%s, Page %d | %s" $name .PageNumber site.Title -}}
   {{- $desc = printf "%s Page %d." $desc .PageNumber -}}
 {{- end -}}{{- end -}}
-{{- $noindex := or .Params.noindex (eq .Section "tags") -}}
+{{- $noindex := or site.Params.noindexSite .Params.noindex (eq .Section "tags") -}}
 {{- $image := .Params.image | default "og.png" | absURL }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
